@@ -2,7 +2,7 @@ public class Java {
 public static void main(String[] args){
 int rollno = 1596;
 String sname = "KRISHNA";
-String course = "Python";
+String course = "Devops";
 System.out.println("LEARN HERE AND LEAD ANYWHERE");
 System.out.println("My name is: " + sname);
 System.out.println("My course is: " + course);
